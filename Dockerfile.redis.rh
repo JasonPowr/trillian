@@ -1,4 +1,4 @@
-FROM registry.redhat.io/rhel9/redis-6@sha256:c6f8d7114c3ad59cb358431743dd69887609622977fea3a6100ce8a6896eee03
+FROM registry.redhat.io/rhel9/redis-6@sha256:69c75ff21b42a7e33629d478d1f61b0b86ba556e18493fe63144bce069181511
 
 LABEL description="Securesign redis is built ontop of rhel9/redis-6 but accepts external connections and runs appendonly mode with full durability."
 LABEL io.k8s.description="Securesign redis is built ontop of rhel9/redis-6 but accepts external connections and runs appendonly mode with full durability."
